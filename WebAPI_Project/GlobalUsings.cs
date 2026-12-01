@@ -1,0 +1,9 @@
+﻿global using WebAPI_Project.Models;
+global using WebAPI_Project.DTOs;
+global using WebAPI_Project.Data;
+global using Microsoft.EntityFrameworkCore;
+global using System.ComponentModel.DataAnnotations;
+global using WebAPI_Project.Services;
+global using WebAPI_Project.Repositories;
+global using WebAPI_Project.Enums;
+global using WebAPI_Project.ResultPatterns;
