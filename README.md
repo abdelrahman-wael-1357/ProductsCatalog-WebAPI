@@ -9,6 +9,7 @@ A clean, well-structured **ASP.NET Core Web API** implementing Layered Architect
 * **Global Exception Handling:** Centralized `ExceptionHandlingMiddleware` to catch and format unhandled exceptions consistently.
 * **EF Core Best Practices:** Entity configurations separated in `Data/Config`, optimized read queries using `AsNoTracking()` and projections (`Select`), and `CancellationToken` support.
 * **Unit Testing:** Comprehensive test suite covering Controllers, Services, and Repositories, supported by reusable assertion helpers (`ControllerResultValidation`).
+* **Secrets Management:** Sensitive configuration values (such as the JWT `SecretKey`) are securely stored using **ASP.NET Core User Secrets** to prevent credential exposure in source control.
 
 ## Tech Stack
 * **Framework:** ASP.NET Core Web API (.NET)
